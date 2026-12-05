@@ -9,14 +9,45 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-craft-dark.svg"><img alt="Craft: five companies since 2015, two patents" src="assets/card-craft-light.svg" width="49%"></picture>
 </p>
 
-### Now
+### FlowGT · job search and interviews
 
-- **[FlowGT](https://github.com/GabrielPower1969/flowgt-open-source)** — a job-search service for New Zealand, built in the open: matching, consent evidence, CV encryption, deletion on schedule.
-- **[Interview skills](https://github.com/GabrielPower1969/InterviewPreparationSkill)** — Claude Code skills that prepare for an interview and debrief the recording afterwards.
-- **[CITANZ](https://github.com/CITANZ)** — tools for the Christchurch IT community: meetup posters, videos, the website.
+| | |
+|---|---|
+| [flowgt-open-source](https://github.com/GabrielPower1969/flowgt-open-source) | A job-search service for New Zealand, built in the open |
+| [flowgt-interview-prep](https://github.com/GabrielPower1969/flowgt-interview-prep) | Research the company and the role, get one prep report |
+| [flowgt-interview-analysis](https://github.com/GabrielPower1969/flowgt-interview-analysis) | Turn an interview recording into a scored debrief |
+| [flowgt-video-debrief](https://github.com/GabrielPower1969/flowgt-video-debrief) | Turn a video link into a report you can replay, claim by claim |
+| [flowgt-mock-interview](https://github.com/GabrielPower1969/flowgt-mock-interview) | A 20-minute mock interview out loud, for a real company and job |
+| [flowgt-recorder](https://github.com/GabrielPower1969/flowgt-recorder) | Record screen, face and voice into one small MP4, on your own computer |
+| [flowgt-radar](https://github.com/GabrielPower1969/flowgt-radar) | Learn from the job-alert service: notebooks and a database map |
+| [flowgt-job-search](https://github.com/GabrielPower1969/flowgt-job-search) | Every morning, new developer and data roles from SEEK in your inbox |
+| [flowgt-weekly-video](https://github.com/GabrielPower1969/flowgt-weekly-video) | Turn a weekly video into a report with jump-to-the-second buttons |
+| [flowgt-plugins](https://github.com/GabrielPower1969/flowgt-plugins) | All FlowGT tools in one install |
+
+### OneMore · making things
+
+| | |
+|---|---|
+| [onemore-thing](https://github.com/GabrielPower1969/onemore-thing) | The homepage, portfolio and blog at onemorething.today |
+| [onemore-cut](https://github.com/GabrielPower1969/onemore-cut) | A talk-show look for vertical talking-head films |
+| [onemore-recorder](https://github.com/GabrielPower1969/onemore-recorder) | Read a script to camera line by line; every take saved and checked |
+| [onemore-story](https://github.com/GabrielPower1969/onemore-story) | A child colours a page, a phone scans it, the picture plays the story in 3D |
+
+### Publish · community
+
+| | |
+|---|---|
+| [publish-citanz-meetup](https://github.com/GabrielPower1969/publish-citanz-meetup) | Posters and videos for CITANZ meetups |
+
+### Research
+
+| | |
+|---|---|
+| [research-phd-outreach](https://github.com/GabrielPower1969/research-phd-outreach) | Research a possible PhD advisor, then draft a sourced cold email |
+| [research-software-drift](https://github.com/GabrielPower1969/research-software-drift) | Does a software update change the answer? Drift in on-device models |
 
 ### Elsewhere
 
-[onemorething.today](https://onemorething.today) · Christchurch, New Zealand
+[onemorething.today](https://onemorething.today) · OneMoreGab · Christchurch, New Zealand
 
-<sub>中文速览：陈广宇，Trimble 软件工程师，住在基督城。业余做求职服务 FlowGT、面试准备与复盘工具，以及 CITANZ 社区的活动工具。</sub>
+<sub>中文速览：陈广宇（OneMoreGab），Trimble 软件工程师，住在基督城。仓库按系列分组：FlowGT 求职与面试、OneMore 创作、Publish 社区发布、Research 研究。</sub>
