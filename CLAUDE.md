@@ -1,12 +1,13 @@
 # github-profile
 
-Source for the GitHub profile of GabrielPower1969: avatar, README banner, README text.
-The published copy goes to the special repo `GabrielPower1969/GabrielPower1969` (README.md + assets/).
+Source for the GitHub profile of OneMoreGab: avatar, README banner, README text.
+The published copy goes to the special repo `OneMoreGab/OneMoreGab` (README.md + assets/).
 
 ## Commands
 - `python3 scripts/build_banner.py` → `assets/banner-light.svg`, `assets/banner-dark.svg`
 - `python3 scripts/build_cards.py` → four achievement cards `assets/card-*-{light,dark}.svg` (facts in CARDS)
 - Avatar: `swift scripts/cutout.swift` (Vision cut-out) → `python3 scripts/retouch.py` → `python3 scripts/build_avatar3d.py <photo> <cutout> "#002FA7" assets/avatar.png "#FFC400"` (upload by hand)
+- README kit for every repo: `readme-kit/` (`GUIDE.md` rules, `TEMPLATE.md` five sections, `make_assets.py spec.yml` → banner/architecture/flow/stats/terminal SVGs light+dark, `shot.py` → framed Chrome screenshots). Sample: InterviewAnalysis.
 - `preview.html` = whole-page mockup (serve the folder over http; file:// is fine too)
 
 ## Invariants

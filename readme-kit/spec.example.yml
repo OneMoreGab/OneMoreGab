@@ -1,0 +1,47 @@
+# readme-kit spec · copy to <repo>/docs/readme/readme.yml, then: python3 make_assets.py docs/readme/readme.yml
+name: App Name
+kicker: What kind of thing · one strength       # small line above the name
+glyph: "AN"                                     # 1–3 letters in the logo square
+tagline: One sentence: who it is for and what problem it removes.
+tags: [feature one, feature two, feature three]
+colors:                       # read them from the app's CSS / theme
+  primary: "#0b63ce"
+  accent: "#ff7a00"
+
+architecture:                 # 2–4 columns, left to right
+  title: Inputs, engine, outputs in one line
+  columns:
+    - title: Input
+      arrow: verb on the arrow
+      items:
+        - {name: Thing, note: "what it is, in plain words"}
+    - title: Core
+      arrow: produces
+      items:
+        - {name: main_module.py, note: "what it does", highlight: true}
+    - title: Output
+      items:
+        - {name: result, note: "what the user gets", highlight: true}
+  caption: One sentence that a beginner remembers.
+
+flow:                         # 3–8 steps
+  title: One run, start to finish
+  steps:
+    - {title: Step, text: "short sentence"}
+
+stats:                        # real numbers only; say where they came from
+  title: By the numbers
+  tiles:
+    - {value: "12", label: "what this number counts"}
+  bars_title: "What the bars compare"
+  bars:
+    - {label: "item", value: 10, highlight: true}
+    - {label: "item", value: 4}
+  unit: ""
+  source: "how these numbers were counted"
+
+terminal:                     # real output only
+  title: First run
+  lines:
+    - "$ command"
+    - "output"

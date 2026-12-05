@@ -7,7 +7,7 @@ type: 接口
 ---
 # github-profile · GitHub 主页
 
-GabrielPower1969 的头像、README 横幅和文字的源文件；发布到同名特殊仓库。
+OneMoreGab 的头像、README 横幅和文字的源文件；发布到同名特殊仓库。
 
 - 负责人：Gabriel
 - 状态：2026-11 在做（Klein Bauhaus 配色）
